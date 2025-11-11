@@ -1,0 +1,223 @@
+[
+    {
+        "id": "port_shanghai",
+        "name": "Shanghai, China",
+        "country": "China",
+        "lat": 31.2304,
+        "lon": 121.4737,
+        "locode": "CNSHA"
+    },
+    {
+        "id": "port_singapore",
+        "name": "Singapore",
+        "country": "Singapore",
+        "lat": 1.3521,
+        "lon": 103.8198,
+        "locode": "SGSIN"
+    },
+    {
+        "id": "port_ningbo",
+        "name": "Ningbo-Zhoushan, China",
+        "country": "China",
+        "lat": 29.9,
+        "lon": 121.6
+    },
+    {
+        "id": "port_shenzhen",
+        "name": "Shenzhen, China",
+        "country": "China",
+        "lat": 22.55,
+        "lon": 114.05
+    },
+    {
+        "id": "port_hongkong",
+        "name": "Hong Kong",
+        "country": "Hong Kong",
+        "lat": 22.3964,
+        "lon": 114.1095
+    },
+    {
+        "id": "port_busan",
+        "name": "Busan, South Korea",
+        "country": "South Korea",
+        "lat": 35.1796,
+        "lon": 129.0756
+    },
+    {
+        "id": "port_tokyo",
+        "name": "Tokyo, Japan",
+        "country": "Japan",
+        "lat": 35.6762,
+        "lon": 139.6503
+    },
+    {
+        "id": "port_colombo",
+        "name": "Colombo, Sri Lanka",
+        "country": "Sri Lanka",
+        "lat": 6.9271,
+        "lon": 79.8612
+    },
+    {
+        "id": "port_mumbai",
+        "name": "Mumbai (Nhava Sheva), India",
+        "country": "India",
+        "lat": 19.07,
+        "lon": 72.88
+    },
+    {
+        "id": "port_jebel_ali",
+        "name": "Jebel Ali (Dubai), UAE",
+        "country": "UAE",
+        "lat": 25.2048,
+        "lon": 55.27,
+        "locode": "AEJEA"
+    },
+    {
+        "id": "port_rotterdam",
+        "name": "Rotterdam, Netherlands",
+        "country": "Netherlands",
+        "lat": 51.9244,
+        "lon": 4.4777,
+        "locode": "NLRTM"
+    },
+    {
+        "id": "port_hamburg",
+        "name": "Hamburg, Germany",
+        "country": "Germany",
+        "lat": 53.5511,
+        "lon": 9.9937,
+        "locode": "DEHAM"
+    },
+    {
+        "id": "port_losangeles",
+        "name": "Los Angeles, USA",
+        "country": "USA",
+        "lat": 33.7405,
+        "lon": -118.2641,
+        "locode": "USLAX"
+    },
+    {
+        "id": "port_newyork",
+        "name": "New York / New Jersey, USA",
+        "country": "USA",
+        "lat": 40.67,
+        "lon": -74.05,
+        "locode": "USNYC"
+    },
+    {
+        "id": "port_port_said",
+        "name": "Port Said, Egypt",
+        "country": "Egypt",
+        "lat": 31.2653,
+        "lon": 32.3019,
+        "locode": "EGPSD"
+    },
+    {
+        "id": "port_tanjung_pelepas",
+        "name": "Tanjung Pelepas, Malaysia",
+        "country": "Malaysia",
+        "lat": 1.39,
+        "lon": 103.36,
+        "locode": "MYTPP"
+    },
+    {
+        "id": "port_port_klang",
+        "name": "Port Klang, Malaysia",
+        "country": "Malaysia",
+        "lat": 3.0,
+        "lon": 101.0,
+        "locode": "MYPKG"
+    },
+    {
+        "id": "port_laem_chabang",
+        "name": "Laem Chabang, Thailand",
+        "country": "Thailand",
+        "lat": 13.127,
+        "lon": 100.915
+    },
+    {
+        "id": "port_jakarta",
+        "name": "Tanjung Priok (Jakarta), Indonesia",
+        "country": "Indonesia",
+        "lat": -6.12,
+        "lon": 106.88
+    },
+    {
+        "id": "port_chennai",
+        "name": "Chennai, India",
+        "country": "India",
+        "lat": 13.0827,
+        "lon": 80.2785
+    },
+    {
+        "id": "port_mundra",
+        "name": "Mundra, India",
+        "country": "India",
+        "lat": 23.83,
+        "lon": 70.06
+    },
+    {
+        "id": "port_karachi",
+        "name": "Karachi, Pakistan",
+        "country": "Pakistan",
+        "lat": 24.8615,
+        "lon": 67.0011
+    },
+    {
+        "id": "port_khalifa",
+        "name": "Khalifa Port (Abu Dhabi), UAE",
+        "country": "UAE",
+        "lat": 24.4539,
+        "lon": 54.3773
+    },
+    {
+        "id": "port_alexandria",
+        "name": "Alexandria, Egypt",
+        "country": "Egypt",
+        "lat": 31.2001,
+        "lon": 29.9092
+    },
+    {
+        "id": "port_felixstowe",
+        "name": "Felixstowe, UK",
+        "country": "UK",
+        "lat": 51.9620,
+        "lon": 1.3511
+    },
+    {
+        "id": "port_antwerp",
+        "name": "Antwerp, Belgium",
+        "country": "Belgium",
+        "lat": 51.2194,
+        "lon": 4.3517
+    },
+    {
+        "id": "port_sydney",
+        "name": "Sydney, Australia",
+        "country": "Australia",
+        "lat": -33.8688,
+        "lon": 151.2093
+    },
+    {
+        "id": "port_melbourne",
+        "name": "Melbourne, Australia",
+        "country": "Australia",
+        "lat": -37.8136,
+        "lon": 144.9631
+    },
+    {
+        "id": "port_durban",
+        "name": "Durban, South Africa",
+        "country": "South Africa",
+        "lat": -29.8579,
+        "lon": 31.0218
+    },
+    {
+        "id": "port_santos",
+        "name": "Santos, Brazil",
+        "country": "Brazil",
+        "lat": -23.952,
+        "lon": -46.328
+    }
+]
+

@@ -1,0 +1,80 @@
+#!/usr/bin/env php
+<?php
+/**
+ * Ship Broker Platform - Artisan Command Line Tool
+ * Simplified version for standalone PHP application
+ */
+
+// Simple command line interface
+if (php_sapi_name() !== 'cli') {
+    die('This script can only be run from the command line.');
+}
+
+echo "🚢 Ship Broker Platform - Command Line Tool\n";
+echo "==========================================\n\n";
+
+// Get command from arguments
+$command = $argv[1] ?? 'help';
+
+switch ($command) {
+    case 'serve':
+        echo "🌐 Starting development server...\n";
+        echo "   Server will be available at: http://localhost:8000\n";
+        echo "   Press Ctrl+C to stop the server\n\n";
+        exec('php -S localhost:8000 index.php');
+        break;
+        
+    case 'status':
+        echo "📊 Application Status:\n";
+        echo "   PHP Version: " . PHP_VERSION . "\n";
+        echo "   Current Directory: " . getcwd() . "\n";
+        
+        // Check if server is running
+        $context = stream_context_create(['http' => ['timeout' => 5]]);
+        $response = @file_get_contents('http://localhost:8000/status.php', false, $context);
+        if ($response !== false) {
+            echo "   ✅ Server is running on port 8000\n";
+            echo "   🔗 Application URL: http://localhost:8000/voyage_caclculator/\n";
+        } else {
+            echo "   ⚠️  Server is not running\n";
+        }
+        break;
+        
+    case 'config':
+        echo "⚙️ Configuration Status:\n";
+        if (file_exists('.env')) {
+            echo "   ✅ .env file exists\n";
+        } else {
+            echo "   ⚠️  .env file not found\n";
+        }
+        
+        if (file_exists('config/app.php')) {
+            echo "   ✅ App configuration exists\n";
+        } else {
+            echo "   ⚠️  App configuration not found\n";
+        }
+        break;
+        
+    case 'setup':
+        echo "🔧 Running setup...\n";
+        if (file_exists('setup_config.php')) {
+            include 'setup_config.php';
+        } else {
+            echo "   ⚠️  Setup script not found\n";
+        }
+        break;
+        
+    case 'help':
+    default:
+        echo "Available commands:\n";
+        echo "  serve    - Start the development server\n";
+        echo "  status   - Check application status\n";
+        echo "  config   - Check configuration files\n";
+        echo "  setup    - Run configuration setup\n";
+        echo "  help     - Show this help message\n\n";
+        echo "Usage: php artisan <command>\n";
+        break;
+}
+
+echo "\n";
+?>
